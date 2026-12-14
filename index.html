@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="da"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stephan Panov – hjemmesider til små virksomheder i Aarhus</title>
+<meta name="description" content="Enkle, hurtige hjemmesider, der virker på mobilen – til små virksomheder i Aarhus. Gratis udkast, fast pris.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1d1b18;--acc:#059669;--soft:#ecf7f2;--mut:#6b655d}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);line-height:1.6;background:#fbfdfc}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;letter-spacing:-.01em;line-height:1.1}
+a{color:inherit}.wrap{max-width:1100px;margin:0 auto;padding:0 26px}
+header{position:sticky;top:0;z-index:10;background:rgba(251,253,252,.9);backdrop-filter:blur(8px);border-bottom:1px solid #dcebe4}
+header .wrap{display:flex;justify-content:space-between;align-items:center;height:66px}
+.logo{font-family:Fraunces,serif;font-weight:700;font-size:20px;text-decoration:none}.logo span{color:var(--acc)}
+nav{display:flex;gap:24px;align-items:center;font-size:15px}nav a{text-decoration:none;color:var(--mut)}
+.btn{display:inline-block;background:var(--acc);color:#fff!important;padding:13px 24px;border-radius:999px;text-decoration:none;font-weight:600}
+.btn.ghost{background:transparent;color:var(--ink)!important;border:2px solid var(--ink)}
+.hero{padding:84px 0 70px}.hero .wrap{display:grid;grid-template-columns:1.4fr 1fr;gap:56px;align-items:center}
+.tag{display:inline-block;background:var(--soft);color:var(--acc);font-weight:600;font-size:14px;padding:6px 14px;border-radius:999px}
+.hero h1{font-size:clamp(38px,5.4vw,64px);margin:18px 0}.hero h1 em{color:var(--acc);font-style:normal}
+.hero p{font-size:19px;color:var(--mut);max-width:560px}.cta{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}
+.me{position:relative}.me img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:24px;box-shadow:16px 16px 0 var(--soft)}
+.me .note{position:absolute;left:-26px;bottom:28px;background:#fff;border-radius:16px;padding:14px 18px;box-shadow:0 12px 30px rgba(0,0,0,.12);font-size:14px;max-width:230px}
+.me .note b{display:block;font-family:Fraunces,serif;font-size:17px}
+section{padding:88px 0}.soft{background:var(--soft)}h2{font-size:clamp(30px,4vw,44px);margin-bottom:14px}
+.lead{color:var(--mut);font-size:18px;max-width:640px;margin-bottom:38px}
+.probs{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.prob{background:#fff;border-radius:18px;padding:22px}.prob b{display:block;font-size:26px;margin-bottom:6px}.prob p{color:var(--mut);font-size:15px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;counter-reset:s}
+.step{border-top:3px solid var(--ink);padding-top:18px}.step:before{counter-increment:s;content:"0" counter(s);font-family:Fraunces,serif;color:var(--acc);font-size:34px;font-weight:700}
+.step h3{font-size:22px;margin:8px 0}.step p{color:var(--mut)}
+.work{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{text-decoration:none;background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 2px 16px rgba(0,0,0,.06);transition:transform .2s}
+.card:hover{transform:translateY(-4px)}.card img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;display:block}
+.card div{padding:16px 20px}.card h3{font-size:19px}.card p{color:var(--mut);font-size:14px}
+.price{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.pbox{background:var(--ink);color:#fff;border-radius:24px;padding:38px}
+.pbox .big{font-family:Fraunces,serif;font-size:54px;font-weight:700}.pbox .big small{font-size:18px;font-weight:400;color:#bbb}
+.pbox ul{list-style:none;margin:22px 0;display:grid;gap:10px}.pbox li:before{content:"✓  ";color:var(--acc);font-weight:700}
+.pbox .mo{border-top:1px solid #444;padding-top:18px;color:#ddd}
+.about{display:grid;grid-template-columns:1fr 1.3fr;gap:50px;align-items:center}
+.about p{font-size:18px;color:#3d3933;margin-bottom:14px}
+.facts{display:flex;gap:28px;margin-top:20px;flex-wrap:wrap}.facts div b{display:block;font-family:Fraunces,serif;font-size:30px;color:var(--acc)}.facts div{color:var(--mut);font-size:14px}
+.contact{text-align:center}.contact .cta{justify-content:center}.contact a.line{display:block;font-size:22px;font-weight:600;margin-top:10px;text-decoration:none}
+footer{padding:30px 0;color:var(--mut);font-size:14px;border-top:1px solid #dcebe4}
+@media(max-width:860px){nav a:not(.btn){display:none}.hero .wrap,.price,.about{grid-template-columns:1fr}.probs{grid-template-columns:1fr 1fr}.steps,.work{grid-template-columns:1fr}.me .note{left:12px}}
+</style></head><body>
+<header><div class="wrap"><a class="logo" href="#">Stephan<span>.</span></a>
+<nav><a href="#saadan">Sådan gør jeg</a><a href="#eksempler">Eksempler</a><a href="#pris">Pris</a><a href="#om">Om mig</a><a class="btn" href="#kontakt">Få et gratis udkast</a></nav></div></header>
+
+<div class="hero"><div class="wrap">
+<div><span class="tag">Hjemmesider til små virksomheder i Aarhus</span>
+<h1>En hjemmeside, der <em>virker</em> – også på mobilen</h1>
+<p>Jeg hedder Stephan og er softwareudvikler i Aarhus. Jeg laver enkle, hurtige hjemmesider til frisører, klinikker, håndværkere, køreskoler og butikker – til en fast pris, og du ser et udkast, før du betaler noget.</p>
+<div class="cta"><a class="btn" href="#kontakt">Få et gratis udkast</a><a class="btn ghost" href="#eksempler">Se eksempler</a></div></div>
+<div class="me"><img src="img/stephan.jpg" alt="Stephan Panov"><div class="note"><b>Gratis udkast</b>Jeg sender en kort video af din nye forside – helt uforpligtende.</div></div>
+</div></div>
+
+<section class="soft"><div class="wrap"><h2>Kender du det?</h2><p class="lead">De fleste kunder finder dig på mobilen. Hvis siden ikke virker dér, ringer de til den næste på listen.</p>
+<div class="probs">
+<div class="prob"><b>📱</b><p>Siden er svær at bruge på mobilen.</p></div>
+<div class="prob"><b>⚠️</b><p>Browseren skriver „ikke sikker“.</p></div>
+<div class="prob"><b>🚧</b><p>Der står „under construction“ eller webhotellets standardside.</p></div>
+<div class="prob"><b>🕰️</b><p>Priser og åbningstider er ikke opdateret.</p></div>
+</div></div></section>
+
+<section id="saadan"><div class="wrap"><h2>Sådan gør jeg</h2><p class="lead">Ingen lange møder og ingen tekniske ord. Du skal bare fortælle, hvad din virksomhed laver.</p>
+<div class="steps">
+<div class="step"><h3>Gratis udkast</h3><p>Jeg laver en ny forside ud fra det, du allerede har, og sender dig en kort video.</p></div>
+<div class="step"><h3>Du retter til</h3><p>Dine tekster, dine billeder, dine priser. Vi retter, til du er tilfreds.</p></div>
+<div class="step"><h3>Online</h3><p>Jeg sætter siden op på dit domæne med https og en kontaktformular, der sender til din mail.</p></div>
+</div></div></section>
+
+<section id="eksempler" class="soft"><div class="wrap"><h2>Eksempler</h2><p class="lead">Tre eksempler på forsider til fiktive virksomheder. Klik for at se hele siden.</p>
+<div class="work">
+<a class="card" href="eksempler/ex-frisor/index.html"><img src="img/ex-frisor.jpg" alt=""><div><h3>Frisør</h3><p>Tidsbestilling, priser og et personligt „Mød frisøren“.</p></div></a>
+<a class="card" href="eksempler/ex-koreskole/index.html"><img src="img/ex-koreskole.jpg" alt=""><div><h3>Køreskole</h3><p>Holdstart, pakkepriser og tilmelding direkte på siden.</p></div></a>
+<a class="card" href="eksempler/ex-tomrer/index.html"><img src="img/ex-tomrer.jpg" alt=""><div><h3>Tømrer</h3><p>Ydelser, fast tilbud og kontakt med ét klik.</p></div></a>
+</div></div></section>
+
+<section id="pris"><div class="wrap price">
+<div><h2>Fast pris – ingen overraskelser</h2><p class="lead">Du betaler først, når du har set udkastet og er tilfreds. Ingen binding på det månedlige.</p></div>
+<div class="pbox"><div class="big">3.995 kr. <small>engangs</small></div>
+<ul><li>Forside, der virker på mobil og computer</li><li>Opsat på dit eget domæne med https</li><li>Kontaktformular til din mail</li><li>Grundlæggende Google-opsætning</li></ul>
+<div class="mo"><b>149 kr./md.</b> for drift, opdateringer og små rettelser – opsig når som helst.</div></div>
+</div></section>
+
+<section id="om" class="soft"><div class="wrap about">
+<img src="img/stephan.jpg" alt="Stephan Panov" style="width:100%;aspect-ratio:1;object-fit:cover;border-radius:24px">
+<div><h2>Om mig</h2>
+<p>Jeg er softwareudvikler med tre års erfaring og bor i Aarhus. I mit job har jeg bygget systemer til restauranter og arbejdet direkte med restaurantchefer – så jeg ved, at en ejer af en lille virksomhed ikke har tid til tekniske detaljer.</p>
+<p>Jeg taler engelsk flydende og er i gang med at lære dansk. Skriv gerne på dansk – jeg svarer hurtigt.</p>
+<div class="facts"><div><b>3 år</b>som softwareudvikler</div><div><b>Aarhus</b>lokal – vi kan mødes</div><div><b>Fast pris</b>du ved, hvad det koster</div></div>
+</div></div></section>
+
+<section id="kontakt" class="contact"><div class="wrap"><h2>Lad os se, hvad din side kunne blive til</h2>
+<p class="lead" style="margin:0 auto 26px">Send navnet på din virksomhed – så laver jeg et gratis udkast.</p>
+<a class="line" href="tel:+4522499933">+45 22 49 99 33</a><a class="line" href="mailto:portugalecbart@gmail.com">portugalecbart@gmail.com</a>
+<div class="cta" style="margin-top:24px"><a class="btn" href="mailto:portugalecbart@gmail.com?subject=Gratis%20udkast">Få et gratis udkast</a><a class="btn ghost" href="https://www.linkedin.com/in/stepan-panov-b0290a431/">LinkedIn</a></div>
+</div></section>
+<footer><div class="wrap">© Stephan Panov · Aarhus · Billeder i eksemplerne: Unsplash</div></footer>
+</body></html>
